@@ -67,7 +67,7 @@ Nous créons par la suite le compte administrateur puis nous accèdons à l'inte
 ## Sur le serveur
 
 Pour configurer le client, nous allons dans la rubrique **Utilisateur** :  
-![alt text](<Screenshot 2026-04-08 095206.png>)
+![alt text](</images/Screenshot 2026-04-08 095206.png>)
 
 Puis nous créons le **nouvel utilisateur** :  
 ![alt text](<Screenshot 2026-04-08 095225.png>)
